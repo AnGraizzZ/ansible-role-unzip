@@ -6,7 +6,7 @@ Example Playbook
 
     - hosts: servers
       roles:
-         - role: unzip
+         - unzip
 
 License
 -------
